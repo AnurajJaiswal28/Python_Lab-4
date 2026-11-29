@@ -1,0 +1,45 @@
+FPL20 - Pandas Filtering and Sorting
+
+Sample 1: Eligible Students
+Input:
+4
+Aman 80 90
+Ravi 55 80
+Neha 70 85
+Karan 65 75
+
+Output:
+Eligible Students:
+Aman 80 90
+Neha 70 85
+Karan 65 75
+Total Eligible: 3
+
+
+Sample 2: No Eligible Students
+Input:
+3
+Aman 50 90
+Ravi 65 60
+Neha 40 70
+
+Output:
+No Eligible Students
+Total Eligible: 0
+
+
+Sample 3: Equal Marks
+Input:
+4
+Ravi 80 90
+Aman 80 85
+Neha 70 80
+Zoya 80 95
+
+Output:
+Eligible Students:
+Aman 80 85
+Ravi 80 90
+Zoya 80 95
+Neha 70 80
+Total Eligible: 4
